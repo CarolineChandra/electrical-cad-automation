@@ -1,0 +1,17 @@
+#python generated files
+__pycache__/
+*.pyc
+#AutoCAD backup and temporary files
+*.bak
+*.dwl
+*.dwl2
+*.sv$
+#Temporary export files
+*.tmp
+#Generated csv in drawing folder
+Drawing/equipment.csv
+#Excel temporary files
+~$*
+#Local editor and AI tool settings
+.vscode/
+.claude/
